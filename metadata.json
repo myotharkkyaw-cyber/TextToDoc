@@ -1,0 +1,6 @@
+{
+  "name": "ScribeScanner",
+  "description": "Scan handwritten documents and images into structured PDF or Word files using Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
